@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MECH 2500 · Mechanics of Materials | Derek Li</title>
+  <meta name="description" content="Derek Li’s first SOLIDWORKS simulations in MECH 2500 and a gallery of torsion and beam deflection tests at Wentworth.">
+  <link rel="stylesheet" href="../manf3200/course.css">
+  <link rel="stylesheet" href="mech.css">
+  <script src="../manf3200/gallery.js" defer></script>
+</head>
+<body>
+  <nav aria-label="Portfolio">
+    <a class="brand" href="../" aria-label="Derek Li, home"><span>DL</span>Derek Li</a>
+    <a class="back" href="../#mech2500"><span aria-hidden="true">←</span> All projects</a>
+  </nav>
+  <main>
+    <header>
+      <p class="kicker">MECH 2500 <span>/</span> Fall 2026</p>
+      <h1>Mechanics of Materials<span>.</span></h1>
+      <p class="intro">These were my first simulations in SOLIDWORKS. I compared the stress plots with hand calculations to see how steel parts respond to pulling, twisting and bending.</p>
+      <div class="jump"><a href="#axial">Lab 7</a><a href="#torsion">Lab 10</a><a href="#bending">Lab 12</a><a href="#lab-gallery">Photos and video</a></div>
+    </header>
+    <div class="projects">
+      <article id="axial" tabindex="-1">
+        <div class="gallery">
+          <a href="images/a8-1.webp" data-caption="Round bar under tension"><img src="images/a8-1.webp" alt="Green axial stress contour on the round steel bar" loading="lazy"></a>
+          <a href="images/a6-2.webp" data-caption="Round bar mesh" hidden><img src="images/a6-2.webp" alt="Triangular surface mesh on the round bar" loading="lazy"></a>
+          <a href="images/a7-0.webp" data-caption="Flat plate mesh" hidden><img src="images/a7-0.webp" alt="Finite element mesh on the rectangular plate" loading="lazy"></a>
+        </div>
+        <div class="copy">
+          <p class="kicker">Lab 7 <span>/</span> Axial Stress</p>
+          <h2>Tension and compression</h2>
+          <p>I applied 1,000 lbf at each end of a round bar and a flat plate made of A36 steel. The plate had less cross-sectional area, so it carried more stress under the same load. I checked the plots against force divided by area and found about 23 MPa in the plate and 8.8 MPa in the bar.</p>
+          <div class="files">
+            <strong>Request view-only access</strong>
+            <a href="https://drive.google.com/file/d/14JFpZIusESMZm8K6Nlw1yFKpM9nGoDJe/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" aria-label="Request view-only access to Lab 7 in Google Drive"><svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>Lab 7 report</a>
+            <small>Request access in Google Drive. I review each request.</small>
+          </div>
+        </div>
+      </article>
+      <article id="torsion" tabindex="-1">
+        <div class="gallery">
+          <a href="images/t7-1.webp" data-caption="Hollow shaft mesh"><img src="images/t7-1.webp" alt="Mesh and boundary conditions on the hollow steel shaft" loading="lazy"></a>
+          <a href="images/t5-0.webp" data-caption="Solid shaft mesh" hidden><img src="images/t5-0.webp" alt="Solid shaft with mesh and restraints visible" loading="lazy"></a>
+          <a href="images/t6-0.webp" data-caption="Shear stress across the solid shaft" hidden><img src="images/t6-0.webp" alt="Shear stress rises across the diameter and crosses zero at the center" loading="lazy"></a>
+        </div>
+        <div class="copy">
+          <p class="kicker">Lab 10 <span>/</span> Shaft Torsion</p>
+          <h2>Solid and hollow shafts</h2>
+          <p>I applied the same torque of 1,000 lb·in to two steel shafts. The solid shaft’s shear stress rose from zero at its center to about 35 MPa at the surface. The hollow shaft reached about 26 MPa at its outer surface. Its larger outside diameter helped explain the difference.</p>
+          <div class="files">
+            <strong>Request view-only access</strong>
+            <a href="https://drive.google.com/file/d/1Re0R1PqG3MulDd4falCUif-PjjjYwh4z/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" aria-label="Request view-only access to Lab 10 in Google Drive"><svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>Lab 10 report</a>
+            <small>Request access in Google Drive. I review each request.</small>
+          </div>
+        </div>
+      </article>
+      <article id="bending" tabindex="-1">
+        <div class="gallery">
+          <a href="images/b1-11.webp" data-caption="Normal stress in the rectangular beam"><img src="images/b1-11.webp" alt="Bending stress contours along a rectangular cantilever" loading="lazy"></a>
+          <a href="images/b1-9.webp" data-caption="Rectangular beam mesh" hidden><img src="images/b1-9.webp" alt="Mesh on both sections of the rectangular beam" loading="lazy"></a>
+          <a href="images/b1-4.webp" data-caption="Normal stress in the round beam" hidden><img src="images/b1-4.webp" alt="Normal stress across the bent round beam" loading="lazy"></a>
+          <a href="images/b1-5.webp" data-caption="Shear stress in the round beam" hidden><img src="images/b1-5.webp" alt="Shear stress contour along the round beam" loading="lazy"></a>
+        </div>
+        <div class="copy">
+          <p class="kicker">Lab 12 <span>/</span> Beam Bending</p>
+          <h2>Bending in cantilever beams</h2>
+          <p>I modeled a round beam and a rectangular beam with a 100 lbf load at each free end. The round beam’s normal stress came within 0.3% of my hand calculation. For the rectangular beam, the simulated normal stress was 27.5% below my calculation. Two things I’d check next are the modeled dimensions and where I sampled the stress.</p>
+          <div class="files">
+            <strong>Request view-only access</strong>
+            <a href="https://drive.google.com/file/d/1bxz8_uHu07F_ODoN1ewnjP0MxrC86kwP/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" aria-label="Request view-only access to Lab 12 in Google Drive"><svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>Lab 12 report</a>
+            <small>Request access in Google Drive. I review each request.</small>
+          </div>
+        </div>
+      </article>
+    </div>
+    <aside class="final">
+      <p class="kicker">Final project <span>/</span> Team of six</p>
+      <h2>Gondola design</h2>
+      <p>For the final project, I worked with five classmates to design a gondola using SOLIDWORKS Simulation.</p>
+    </aside>
+    <section id="lab-gallery" tabindex="-1" aria-labelledby="photos-title">
+      <p class="kicker">Hands-on labs <span>/</span> Photos and video</p>
+      <h2 id="photos-title">Inside the materials lab</h2>
+      <p class="intro">On the test bench, a straight edge became a spiral under torque. For the bending tests, we used a dial indicator to measure how far a beam moved under load.</p>
+      <div class="album">
+        <figure class="clip">
+          <video controls playsinline preload="none" width="640" height="360" poster="images/poster.jpg" aria-label="A metal bar twisting in the torsion machine, silent video" src="torsion.mp4"></video>
+          <figcaption>Torsion test in motion</figcaption>
+        </figure>
+        <figure class="photo photo-3">
+          <a data-caption="Twist in a square bar" href="images/lab-3.webp" aria-label="Enlarge photo of a square bar twisted into a tight spiral between the grips"><img src="images/lab-3.webp" alt="A square bar twists into a tight spiral between the grips" loading="lazy"></a>
+          <figcaption>Twist in a square bar</figcaption>
+        </figure>
+        <figure class="photo photo-0">
+          <a data-caption="Before testing" href="images/lab-0.webp" aria-label="Enlarge photo of round steel and aluminum specimens marked along their length"><img src="images/lab-0.webp" alt="Round steel and aluminum specimens marked along their length" loading="lazy"></a>
+          <figcaption>Before testing</figcaption>
+        </figure>
+        <figure class="photo photo-1">
+          <a data-caption="Aluminum specimen in the test rig" href="images/lab-1.webp" aria-label="Enlarge photo of a round aluminum specimen clamped between opposing chucks"><img src="images/lab-1.webp" alt="A round aluminum specimen clamped between opposing chucks" loading="lazy"></a>
+          <figcaption>Aluminum specimen in the test rig</figcaption>
+        </figure>
+        <figure class="photo photo-2">
+          <a data-caption="After the torsion test" href="images/lab-2.webp" aria-label="Enlarge photo of spiral markings and a fracture in the tested round specimens"><img src="images/lab-2.webp" alt="Spiral markings and a fracture in the tested round specimens" loading="lazy"></a>
+          <figcaption>After the torsion test</figcaption>
+        </figure>
+        <figure class="photo photo-8">
+          <a data-caption="Square bar before loading" href="images/lab-8.webp" aria-label="Enlarge photo of straight square bar mounted in the torsion machine"><img src="images/lab-8.webp" alt="Straight square bar mounted in the torsion machine" loading="lazy"></a>
+          <figcaption>Square bar before loading</figcaption>
+        </figure>
+        <figure class="photo photo-4">
+          <a data-caption="After twisting" href="images/lab-4.webp" aria-label="Enlarge photo of a twisted bar held by one end in the chuck"><img src="images/lab-4.webp" alt="A twisted bar held by one end in the chuck" loading="lazy"></a>
+          <figcaption>After twisting</figcaption>
+        </figure>
+        <figure class="photo photo-5">
+          <a data-caption="Fracture surfaces" href="images/lab-5.webp" aria-label="Enlarge photo of two twisted square bars with their separated ends"><img src="images/lab-5.webp" alt="Two twisted square bars with their separated ends" loading="lazy"></a>
+          <figcaption>Fracture surfaces</figcaption>
+        </figure>
+        <figure class="photo photo-6">
+          <a data-caption="Beam deflection setup" href="images/lab-6.webp" aria-label="Enlarge photo of a dial indicator over a supported beam with marked samples on the bench"><img src="images/lab-6.webp" alt="A dial indicator over a supported beam with marked samples on the bench" loading="lazy"></a>
+          <figcaption>Beam deflection setup</figcaption>
+        </figure>
+        <figure class="photo photo-7">
+          <a data-caption="Reading the dial indicator" href="images/lab-7.webp" aria-label="Enlarge photo of students checking a beam with a dial indicator and test weights"><img src="images/lab-7.webp" alt="Students checking a beam with a dial indicator and test weights" loading="lazy"></a>
+          <figcaption>Reading the dial indicator</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer><a class="back" href="../#mech2500"><span aria-hidden="true">←</span> All projects</a><a href="../#contact">Contact Derek</a></footer>
+  <dialog aria-label="Project image">
+    <form method="dialog"><button aria-label="Close image" autofocus>×</button></form>
+    <img alt="">
+    <p></p>
+  </dialog>
+  <script src="photos.js"></script>
+</body>
+</html>

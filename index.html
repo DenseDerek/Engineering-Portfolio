@@ -215,6 +215,72 @@
     }
     .section-copy { max-width: 560px; margin: 0; color: var(--muted); font-size: 18px; line-height: 1.7; }
 
+    .course {
+      max-width: 1420px;
+      margin: 0 auto 24px;
+      padding: clamp(20px, 2.6vw, 40px);
+      background: var(--ink);
+      color: var(--white);
+    }
+    .course-heading { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; margin-bottom: 26px; }
+    .course-heading h3 { font-size: clamp(32px, 3.4vw, 52px); line-height: 1; letter-spacing: -.045em; margin: 10px 0 0; }
+    .course-label, .course-link { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; }
+    .course-label { color: #ff9861; }
+    .course-link { display: inline-flex; align-items: center; gap: 16px; min-height: 40px; border-bottom: 1px solid var(--orange); }
+    .course-item b { color: #ff9861; font-size: 21px; line-height: 1; }
+    /* Match the four originals' proportions so the tools, specimens and diagram stay in frame. */
+    .course-previews { display: grid; grid-template-columns: .961fr 1.376fr .86fr .753fr; gap: clamp(10px, 1.2vw, 20px); }
+    .course-item { min-width: 0; display: flex; flex-direction: column; }
+    .course-item img { width: 100%; height: auto; }
+    .course-item span { display: flex; align-items: center; justify-content: space-between; gap: 4px; padding: 15px 0 10px; font-weight: 700; font-size: clamp(16px, 1.45vw, 22px); letter-spacing: -.025em; }
+    .course-item:is(:hover, :focus-visible), .course-link:is(:hover, :focus-visible) { color: #ff9861; }
+    @media (max-width: 900px) {
+      .course-previews { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+      .course-item img { aspect-ratio: 1; object-fit: cover; }
+      .course-item .diagram-preview { object-fit: contain; background: linear-gradient(#fafafa 50%, #4d4d4d 50%); }
+      .course-item .wrench-preview { object-fit: contain; background: #d5bd9d; }
+    }
+    @media (max-width: 540px) {
+      .course { padding: 20px 14px 12px; }
+      .course-heading { gap: 8px; margin-bottom: 18px; }
+      .course-heading h3 { font-size: clamp(23px, 6.5vw, 32px); }
+      .course-previews { gap: 10px; }
+      .course-item span { padding-top: 9px; font-size: clamp(13px, 3.6vw, 16px); }
+      .course-item b { font-size: 16px; }
+    }
+
+    #mech2500 .course-previews { grid-template-columns: repeat(4, minmax(0,1fr)); }
+    #mech2500 img { aspect-ratio: 4/3; object-fit: contain; background: #fff; }
+    #mech2500 .bench-cover { object-fit: cover; }
+    @media (max-width: 900px) {
+      #mech2500 .course-previews { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    }
+    .sme-project {
+      margin: 24px auto 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr 1.08fr;
+      align-items: stretch;
+    }
+    .pen-info { padding: clamp(26px, 4vw, 68px); align-self: center; }
+    .pen-info .course-label { margin: 0; font-size: .875rem; line-height: 1.5; }
+    .pen-info h3 { margin: 20px 0; font-size: clamp(3rem, 6vw, 6rem); line-height: .91; text-transform: uppercase; letter-spacing: -.055em; }
+    .pen-info h3 span { color: var(--orange); }
+    .pen-intro { color: #dbe1e4; font-size: 1.1rem; line-height: 1.55; max-width: 40ch; margin: 0 0 24px; }
+    .pen-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; }
+    .pen-actions a { display: inline-flex; align-items: center; min-height: 46px; font-weight: 700; font-size: 1rem; }
+    .pen-actions a:first-child { background: var(--orange); padding: 0 18px; color: #101820; }
+    .pen-actions a:last-child { gap: 9px; }
+    .pen-actions svg { width: 16px; height: 16px; fill: #ff9861; stroke: none; }
+    .pen-actions a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .pen-cover { position: relative; display: block; overflow: hidden; }
+    .pen-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 64%; transition: transform .45s; }
+    @media (prefers-reduced-motion: no-preference) { .pen-cover:hover img { transform: scale(1.035); } }
+    @media (max-width: 800px) {
+      .sme-project { grid-template-columns: 1fr; padding: 0; }
+      .pen-cover { grid-row: 1; aspect-ratio: 16/10; }
+      .pen-info h3 { font-size: clamp(2.6rem, 10vw, 4.5rem); }
+    }
     .project-list { max-width: 1420px; margin: 0 auto; display: grid; gap: 24px; }
     .project-card {
       min-height: 430px;
@@ -599,7 +665,7 @@
     <div class="reveal reveal-right hero-dashboard" style="transition-delay: 220ms;">
       <div class="hero-card hero-card-main">
         <div class="status-line"><span></span> Available for engineering opportunities</div>
-        <div class="hero-card-number">02</div>
+        <div class="hero-card-number">10</div>
         <p>Featured engineering and fabrication projects</p>
       </div>
       <div class="hero-card-row">
@@ -696,7 +762,61 @@
         </div>
       </div>
       <div class="section projects-body">
-        <div class="project-list" id="project-list">
+        <section class="course" id="project-list" aria-labelledby="course-title">
+          <div class="course-heading">
+            <div>
+              <span class="course-label">MANF 3200 &nbsp; / &nbsp; Fall 2026</span>
+              <h3 id="course-title">Additive Manufacturing</h3>
+            </div>
+            <a class="course-link" href="manf3200/">View all 4 projects</a>
+          </div>
+          <div class="course-previews">
+            <a class="course-item" href="manf3200/#giveaway">
+              <img src="manf3200/previews/giveaway.png" width="521" height="542" alt="A minifigure riding the blue WIT leopard" loading="lazy" />
+              <span>Open Day Giveaway <b aria-hidden="true">+</b></span>
+            </a>
+            <a class="course-item" href="manf3200/#4d-printing">
+              <img class="diagram-preview" src="manf3200/previews/4d-printing.png" width="600" height="436" alt="A flat sheet transforming into a cube in response to water" loading="lazy" />
+              <span>4D Printing <b aria-hidden="true">+</b></span>
+            </a>
+            <a class="course-item" href="manf3200/#tensile">
+              <img src="manf3200/previews/tensile.png" width="239" height="278" alt="Three fractured tensile specimens on the lab bench" loading="lazy" />
+              <span>Tensile Testing <b aria-hidden="true">+</b></span>
+            </a>
+            <a class="course-item" href="manf3200/#wrench">
+              <img class="wrench-preview" src="manf3200/previews/wrench.png" width="283" height="376" alt="A red metal pipe wrench beside the white printed prototype" loading="lazy" />
+              <span>Pipe Wrench <b aria-hidden="true">+</b></span>
+            </a>
+          </div>
+        </section>
+        <section class="course" id="mech2500" aria-labelledby="mech-title">
+          <div class="course-heading">
+            <div>
+              <span class="course-label">MECH 2500 &nbsp; / &nbsp; Fall 2026</span>
+              <h3 id="mech-title">Mechanics of Materials</h3>
+            </div>
+            <a class="course-link" href="mech2500/">View labs and gallery</a>
+          </div>
+          <div class="course-previews">
+            <a class="course-item" href="mech2500/#axial">
+              <img src="mech2500/images/a8-1.webp" width="1177" height="912" alt="Green axial stress contour on the round steel bar" loading="lazy" />
+              <span>Axial Stress <b aria-hidden="true">+</b></span>
+            </a>
+            <a class="course-item" href="mech2500/#torsion">
+              <img src="mech2500/images/t7-1.webp" width="1143" height="648" alt="Mesh and boundary conditions on the hollow steel shaft" loading="lazy" />
+              <span>Shaft Torsion <b aria-hidden="true">+</b></span>
+            </a>
+            <a class="course-item" href="mech2500/#bending">
+              <img src="mech2500/images/b1-11.webp" width="1275" height="599" alt="Bending stress contours along a rectangular cantilever" loading="lazy" />
+              <span>Beam Bending <b aria-hidden="true">+</b></span>
+            </a>
+            <a class="course-item" href="mech2500/#lab-gallery">
+              <img class="bench-cover" src="mech2500/images/lab-3.webp" width="2048" height="1536" alt="A square bar twists into a tight spiral between the grips" loading="lazy" />
+              <span>Lab Gallery <b aria-hidden="true">+</b></span>
+            </a>
+          </div>
+        </section>
+        <div class="project-list">
           <div class="reveal reveal-left">
             <article class="project-card">
               <div class="project-visual">
@@ -726,6 +846,21 @@
             </article>
           </div>
         </div>
+
+        <section class="course sme-project" id="sme-project" aria-labelledby="sme-project-title">
+          <div class="pen-info">
+            <p class="course-label">SME &nbsp; / &nbsp; Club workshop</p>
+            <h3 id="sme-project-title">Machined<br />Pens<span>.</span></h3>
+            <p class="pen-intro">As vice president of the Wentworth Society of Manufacturing, I organized lab sessions and helped members turn metal stock into pen components on the lathe.</p>
+            <div class="pen-actions">
+              <a href="sme/">Explore the workshop</a>
+              <a href="sme/#videos"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 1L15 8L2 15Z"/></svg>Watch lab clips</a>
+            </div>
+          </div>
+          <a class="pen-cover" href="sme/" aria-label="View the SME Machined Pens project">
+            <img src="sme/media/brass.webp" alt="Brass pen stock supported between the lathe spindle and tailstock" width="1275" height="1700" loading="lazy" />
+          </a>
+        </section>
       </div>
     </section>
 
